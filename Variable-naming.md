@@ -4,11 +4,11 @@ Symbols that are higher up on the list go first
 
 | Symbol | Definition |
 | ----------- | ----------- |
+| R | Right |
+| L | Left |
 | F | Front |
 | B | Back |
 | S | Gamepad Stick |
-| R | Right |
-| L | Left |
 | U | Lifting mechanism |
 | G | Grabbing mechanism |
 | M | Controllable Motor |
